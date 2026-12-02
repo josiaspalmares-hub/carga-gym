@@ -34,6 +34,9 @@ const PREGUNTAS = [
   { p: '¿Hay estacionamiento?', r: 'Sí, en el sótano del edificio y es gratis mientras entrenas. También estamos a 5 cuadras del metro Altamira.' },
   { p: '¿Puedo congelar el plan?', r: 'Sí, hasta 15 días al mes si viajas o te enfermas. Solo avísanos por WhatsApp antes.' },
   { p: '¿Abren en feriados?', r: 'Sí, con horario de domingo (8:00 a. m. a 1:00 p. m.). Lo avisamos en Instagram unos días antes.' },
+  { p: '¿Hay duchas y lockers?', r: 'Sí. Hay duchas con agua caliente y lockers; trae tu candado. Las toallas las llevas tú.' },
+  { p: '¿Puedo pagar en bolívares?', r: 'Sí, a la tasa del BCV del día, por pago móvil o transferencia. También aceptamos Zelle y efectivo en dólares.' },
+  { p: '¿Hay clases para menores de edad?', r: 'Desde los 16 años con autorización de un representante. Para menores de esa edad, consúltanos por WhatsApp.' },
   { p: '¿Nunca he ido a un gimnasio, puedo empezar?', r: 'Claro. Empiezas con una evaluación y una rutina de primera semana. El plan Con entrenador es el más cómodo para arrancar.' },
 ]
 
@@ -91,19 +94,41 @@ export function Ubicacion() {
 export function Pie() {
   return (
     <footer className="bg-grafito-2 text-hueso">
-      <div className="contenedor grid gap-6 py-10 md:grid-cols-[1fr_auto] md:items-end">
+      <div className="contenedor grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="titular text-4xl">CARGA</p>
-          <p className="mt-3 max-w-xl text-hueso/75">
-            <strong className="text-hueso">Proyecto de muestra.</strong> CARGA es un gimnasio ficticio hecho por{' '}
-            <a className="underline underline-offset-2" href="https://josias-palmares.vercel.app" target="_blank" rel="noopener">Josías Palmares</a>{' '}
-            para su portafolio. Nombres, precios, horarios y dirección son de ejemplo.
-          </p>
-          <p className="mt-2 text-sm text-hueso/65">
-            Fotos: <a className="underline" href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> · Mapa: <a className="underline" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Tasa: <a className="underline" href="https://ve.dolarapi.com" target="_blank" rel="noopener">DolarApi</a>
+          <p className="titular text-5xl">CARGA</p>
+          <p className="mt-3 max-w-sm text-hueso/75">Gimnasio en Los Palos Grandes. Pesas, cardio, boxeo y clases con entrenador, con un solo pase.</p>
+          <p className="mt-5 flex items-center gap-3 text-hueso/85">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></svg>
+            @carga.gym <span className="text-sm text-hueso/55">(usuario de muestra)</span>
           </p>
         </div>
-        <a className="underline-offset-4 hover:underline" href="/privacidad.html">Privacidad</a>
+        <nav aria-label="Enlaces del pie">
+          <p className="font-semibold">Entrena</p>
+          <ul className="mt-3 grid gap-2 text-hueso/80">
+            <li><a className="hover:underline" href="#horario">Horario de clases</a></li>
+            <li><a className="hover:underline" href="#planes">Planes y precios</a></li>
+            <li><a className="hover:underline" href="#areas">Áreas</a></li>
+            <li><a className="hover:underline" href="#coaches">Entrenadores</a></li>
+            <li><a className="hover:underline" href="#preguntas">Preguntas</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p className="font-semibold">Visítanos</p>
+          <p className="mt-3 text-hueso/80">{GYM.direccion}</p>
+          <p className="mt-2 text-hueso/80">{HORARIO[0].dias}: {HORARIO[0].horas}</p>
+          <a className="boton boton--senal mt-5" href={GYM.como_llegar} target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+      <div className="border-t border-hueso/10">
+        <div className="contenedor grid gap-3 py-6 text-sm text-hueso/65 md:grid-cols-[1fr_auto] md:items-center">
+          <p>
+            <strong className="text-hueso">Proyecto de muestra.</strong> CARGA es un gimnasio ficticio hecho por{' '}
+            <a className="underline underline-offset-2" href="https://josias-palmares.vercel.app" target="_blank" rel="noopener">Josías Palmares</a>{' '}
+            para su portafolio. Nombres, precios, horarios y dirección son de ejemplo. Fotos: <a className="underline" href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> · Mapa: <a className="underline" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+          </p>
+          <a className="underline-offset-4 hover:underline" href="/privacidad.html">Privacidad</a>
+        </div>
       </div>
     </footer>
   )

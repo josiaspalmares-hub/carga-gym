@@ -57,7 +57,24 @@ const RAZONES = [
 export function Razones() {
   return (
     <section className="contenedor grid gap-10 py-16 md:grid-cols-[0.9fr_1.1fr] md:py-24" aria-labelledby="razones-titulo">
-      <h2 id="razones-titulo" className="titular text-5xl md:text-6xl">Por qué la gente se queda</h2>
+      <div>
+        <h2 id="razones-titulo" className="titular text-5xl md:text-6xl">Por qué la gente se queda</h2>
+        <img
+          src="/img/grupal-640.webp"
+          srcSet="/img/grupal-640.webp 640w, /img/grupal-1200.webp 1200w"
+          sizes="(max-width: 767px) 92vw, 40vw"
+          width={640}
+          height={480}
+          loading="lazy"
+          alt="Clase grupal en CARGA"
+          className="mt-8 aspect-[4/3] w-full rounded-[var(--radius-tarjeta)] object-cover"
+        />
+        <dl className="mt-6 grid grid-cols-3 gap-4 border-t border-grafito/15 pt-5">
+          <div><dt className="text-sm text-gris">Socios activos</dt><dd className="titular text-3xl">+350</dd></div>
+          <div><dt className="text-sm text-gris">Entrenadores</dt><dd className="titular text-3xl">4</dd></div>
+          <div><dt className="text-sm text-gris">Zonas</dt><dd className="titular text-3xl">4</dd></div>
+        </dl>
+      </div>
       <ol className="grid gap-8">
         {RAZONES.map((r, i) => (
           <li key={r.titulo} className="grid grid-cols-[56px_1fr] gap-4 border-t border-grafito/15 pt-6">
