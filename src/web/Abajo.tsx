@@ -1,4 +1,5 @@
 import { COACHES, GYM, HORARIO } from '@/datos'
+import { Logo } from '@/components/Logo'
 
 export function Coaches() {
   return (
@@ -96,7 +97,7 @@ export function Pie() {
     <footer className="bg-grafito-2 text-hueso">
       <div className="contenedor grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="titular text-5xl">CARGA</p>
+          <Logo className="text-5xl" />
           <p className="mt-3 max-w-sm text-hueso/75">Gimnasio en Los Palos Grandes. Pesas, cardio, boxeo y clases con entrenador, con un solo pase.</p>
           <p className="mt-5 flex items-center gap-3 text-hueso/85">
             <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></svg>
